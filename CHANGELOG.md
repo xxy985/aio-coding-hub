@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.56.1](https://github.com/dyndynjyxa/aio-coding-hub/compare/aio-coding-hub-v0.56.0...aio-coding-hub-v0.56.1) (2026-06-04)
+
+
+### Bug Fixes
+
+* **skills:** 修复外来 managed skill 刷新识别 ([1ab7378](https://github.com/dyndynjyxa/aio-coding-hub/commit/1ab7378c8d66db0b3319f3a080cc14504ab99a16))
+
+
+### Styles
+
+* **ui:** 统一对话框最大宽度及交互样式调整 ([94ea461](https://github.com/dyndynjyxa/aio-coding-hub/commit/94ea461bf032d448ca2616ff37cf988efb620e70))
+
 ## [0.56.0](https://github.com/dyndynjyxa/aio-coding-hub/compare/aio-coding-hub-v0.55.0...aio-coding-hub-v0.56.0) (2026-06-04)
 
 
